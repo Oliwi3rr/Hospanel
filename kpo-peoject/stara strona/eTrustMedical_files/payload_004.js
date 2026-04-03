@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/pl/team", {data:[{}],fetch:{},mutations:void 0});
